@@ -41,7 +41,7 @@
     "postcss": "8.5.29",
     "tsx": "4.23.15",
     "typescript": "^5",
-    "vite": "8.3.4",
+    "vite": "8.3.7",
     "vite-css-modules": "1.16.0",
     "wrangler": "4.149.0"
   },
